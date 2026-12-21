@@ -6,7 +6,7 @@
 
 | 연구 폴더 | 이번 검증에서 확인한 점 | 보고서와 자료 |
 |---|---|---|
-| [P3　농가 경유비와 하원 선거](03-farm-diesel-and-votes/) | 630개 군 중 504개를 공식 개표와 대조했다. 농업군 265개에서 주를 하나씩 제외하자 경유비 추가 시 예측오차가 0.96% 늘었다. | [한국어 3쪽](03-farm-diesel-and-votes/report-ko.pdf) · [ZIP 2.04 MB](https://github.com/skmun-github/us-agriculture-shipping-locks-and-fuel/raw/refs/heads/main/03-farm-diesel-and-votes/review-data.zip) |
+| [P3　농가 경유비와 하원 선거](03-farm-diesel-and-votes/) | 630개 군 중 508개를 공식 개표와 대조했다. 농업군 265개에서 주를 하나씩 제외하자 경유비 추가 시 예측오차가 0.96% 늘었다. | [한국어 3쪽](03-farm-diesel-and-votes/report-ko.pdf) · [ZIP 2.05 MB](https://github.com/skmun-github/us-agriculture-shipping-locks-and-fuel/raw/refs/heads/main/03-farm-diesel-and-votes/review-data.zip) |
 | [HFR　수확기 연료비 지원](05-harvest-fuel-relief/) | 두 정책 모두 74.71%를 먼저 지급하면 작물별 방식의 배분 오차가 약 381만 달러 줄었다. 한 달 전 가격 확정 비중이 15%에서 16%로 오르면 순위가 바뀐다. | [한국어 2쪽](05-harvest-fuel-relief/report-ko.pdf) · [ZIP 5.67 MB](https://github.com/skmun-github/us-agriculture-shipping-locks-and-fuel/raw/refs/heads/main/05-harvest-fuel-relief/review-data.zip) |
 
 ## 선행 결과가 이번 가이드와 만나는 지점
